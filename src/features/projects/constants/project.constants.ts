@@ -34,7 +34,6 @@ export const WORKSPACE_TABS: WorkspaceTabConfig[] = [
   { id: 'health', label: 'Health Scorecards', isPlaceholder: false },
   { id: 'risks', label: 'Risks & Vulnerabilities', isPlaceholder: false },
   { id: 'feedback', label: 'Feedback', isPlaceholder: false },
-  { id: 'reports', label: 'Reports & Analytics', isPlaceholder: true },
   { id: 'settings', label: 'Settings', isPlaceholder: false },
 ];
 

@@ -6,17 +6,8 @@ import { PublicOnlyRoute } from './PublicOnlyRoute';
 import { NotFoundPage } from '@/shared/components/pages/NotFoundPage';
 import { UnauthorizedPage } from '@/shared/components/pages/UnauthorizedPage';
 import { ROUTES } from '@/shared/constants/routes.constants';
-import { EmptyState } from '@/shared/components/feedback/EmptyState';
-import {
-  LoginPage,
-  ForgotPasswordPage,
-  ResetPasswordPage,
-  SessionExpiredPage,
-} from '@/features/auth';
-import {
-  OrganizationSetupPage,
-  OrganizationProfilePage,
-} from '@/features/organization';
+import { LoginPage, ForgotPasswordPage, ResetPasswordPage, SessionExpiredPage } from '@/features/auth';
+import { OrganizationSetupPage, OrganizationProfilePage } from '@/features/organization';
 import {
   ProjectsListPage,
   CreateProjectPage,
@@ -28,6 +19,7 @@ import { ProjectHealthPage } from '@/features/health';
 import { ProjectRiskPage } from '@/features/risks';
 import { ProjectFeedbackPage } from '@/features/feedback';
 import { SettingsPage } from '@/features/settings';
+import { ProfilePage } from '@/features/profile';
 
 export const router = createBrowserRouter([
   // Public Root Redirect
@@ -118,15 +110,6 @@ export const router = createBrowserRouter([
         element: <ProjectHealthPage />,
       },
       {
-        path: ROUTES.PROTECTED.METRICS,
-        element: (
-          <EmptyState
-            title="Metrics Feature Architecture Ready"
-            description="Metrics tracking route entry ready."
-          />
-        ),
-      },
-      {
         path: ROUTES.PROTECTED.RISKS,
         element: <ProjectRiskPage />,
       },
@@ -140,12 +123,7 @@ export const router = createBrowserRouter([
       },
       {
         path: ROUTES.PROTECTED.PROFILE,
-        element: (
-          <EmptyState
-            title="Profile Architecture Ready"
-            description="User profile management route entry ready."
-          />
-        ),
+        element: <ProfilePage />,
       },
     ],
   },

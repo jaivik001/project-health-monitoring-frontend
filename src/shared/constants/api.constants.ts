@@ -8,6 +8,11 @@ export const API_ENDPOINTS = {
     RESET_PASSWORD: '/auth/reset-password',
     LOGOUT: '/auth/logout',
   },
+  USERS: {
+    PROFILE: '/users/profile',
+    UPDATE: '/users',
+    CHANGE_PASSWORD: '/change-password',
+  },
   ORGANIZATIONS: {
     BASE: '/organizations',
     CREATE: '/organizations',

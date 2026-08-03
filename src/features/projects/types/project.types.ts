@@ -10,7 +10,6 @@ export type ProjectWorkspaceTab =
   | 'health'
   | 'risks'
   | 'feedback'
-  | 'reports'
   | 'settings';
 
 export interface Project {

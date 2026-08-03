@@ -3,7 +3,6 @@ import { Menu, Search } from 'lucide-react';
 import { useSidebarStore } from '../../stores/sidebarStore';
 import { Breadcrumb } from '../navigation/Breadcrumb';
 import { ThemeToggle } from './ThemeToggle';
-import { NotificationButton } from './NotificationButton';
 import { UserMenu } from './UserMenu';
 
 export function Header() {
@@ -44,9 +43,6 @@ export function Header() {
             ⌘K
           </kbd>
         </div>
-
-        {/* Notification Bell */}
-        <NotificationButton />
 
         {/* Theme Toggle */}
         <ThemeToggle />

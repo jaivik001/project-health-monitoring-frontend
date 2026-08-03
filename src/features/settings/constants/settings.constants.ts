@@ -25,24 +25,6 @@ export const SETTINGS_NAV_ITEMS: SettingsNavItem[] = [
     iconName: 'Building2',
   },
   {
-    id: 'integrations',
-    label: 'Integration Settings',
-    description: 'Manage connected GitHub repositories & ClickUp workspaces',
-    iconName: 'Cable',
-  },
-  {
-    id: 'health',
-    label: 'Health Engine Settings',
-    description: 'Calculation schedules, auto-triggering & metric weights',
-    iconName: 'Activity',
-  },
-  {
-    id: 'risks',
-    label: 'Risk Engine Settings',
-    description: 'Risk calculation frequency & severity threshold levels',
-    iconName: 'ShieldAlert',
-  },
-  {
     id: 'account',
     label: 'Account & Security',
     description: 'Profile information, password changes & active sessions',

@@ -17,10 +17,8 @@ export const DEFAULT_OWNER_LAYOUT: WidgetConfig[] = [
   { id: 'PROJECTS_SUMMARY', span: 'col-span-2', order: 2, enabled: true },
   { id: 'PROJECT_HEALTH_DISTRIBUTION', span: 'col-span-2', order: 3, enabled: true },
   { id: 'PROJECT_RISK_SUMMARY', span: 'col-span-2', order: 4, enabled: true },
-  { id: 'INTEGRATION_STATUS', span: 'col-span-2', order: 5, enabled: true },
   { id: 'CLIENT_FEEDBACK_SUMMARY', span: 'col-span-2', order: 6, enabled: true },
   { id: 'RECENT_PROJECTS', span: 'col-span-4', order: 7, enabled: true },
-  { id: 'RECENT_ACTIVITIES', span: 'col-span-4', order: 8, enabled: true },
 ];
 
 export const DEFAULT_MANAGER_LAYOUT: WidgetConfig[] = [
@@ -28,13 +26,10 @@ export const DEFAULT_MANAGER_LAYOUT: WidgetConfig[] = [
   { id: 'PROJECT_HEALTH_DISTRIBUTION', span: 'col-span-2', order: 2, enabled: true },
   { id: 'PROJECT_RISK_SUMMARY', span: 'col-span-2', order: 3, enabled: true },
   { id: 'RECENT_PROJECTS', span: 'col-span-4', order: 4, enabled: true },
-  { id: 'RECENT_ACTIVITIES', span: 'col-span-4', order: 5, enabled: true },
 ];
 
 export const DEFAULT_DEVELOPER_LAYOUT: WidgetConfig[] = [
   { id: 'PROJECT_HEALTH_DISTRIBUTION', span: 'col-span-2', order: 1, enabled: true },
-  { id: 'INTEGRATION_STATUS', span: 'col-span-2', order: 2, enabled: true },
-  { id: 'RECENT_ACTIVITIES', span: 'col-span-4', order: 3, enabled: true },
 ];
 
 export const DEFAULT_CLIENT_LAYOUT: WidgetConfig[] = [

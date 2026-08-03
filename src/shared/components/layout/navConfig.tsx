@@ -3,12 +3,8 @@ import {
   LayoutDashboard,
   Building2,
   FolderKanban,
-  Zap,
-  BarChart3,
-  Bell,
   Settings,
   UserCheck,
-  HeartPulse,
 } from 'lucide-react';
 import { ROUTES } from '../../constants/routes.constants';
 import { UserRole } from '../../types/auth.types';
@@ -53,24 +49,6 @@ export const OWNER_NAV_ITEMS: NavItemConfig[] = [
     icon: <FolderKanban className="h-5 w-5" />,
   },
   {
-    id: 'integrations',
-    label: 'Integrations',
-    href: ROUTES.PROTECTED.INTEGRATIONS,
-    icon: <Zap className="h-5 w-5" />,
-  },
-  {
-    id: 'reports',
-    label: 'Reports',
-    href: ROUTES.PROTECTED.REPORTS,
-    icon: <BarChart3 className="h-5 w-5" />,
-  },
-  {
-    id: 'notifications',
-    label: 'Notifications',
-    href: ROUTES.PROTECTED.NOTIFICATIONS,
-    icon: <Bell className="h-5 w-5" />,
-  },
-  {
     id: 'settings',
     label: 'Settings',
     href: ROUTES.PROTECTED.SETTINGS,
@@ -107,39 +85,9 @@ export const ADVANCED_NAV_GROUPS: NavGroupConfig[] = [
     ],
   },
   {
-    id: 'analytics',
-    label: 'Health & Insights',
-    items: [
-      {
-        id: 'health',
-        label: 'Health Scorecards',
-        href: ROUTES.PROTECTED.HEALTH,
-        icon: <HeartPulse className="h-5 w-5" />,
-      },
-      {
-        id: 'reports',
-        label: 'Reports',
-        href: ROUTES.PROTECTED.REPORTS,
-        icon: <BarChart3 className="h-5 w-5" />,
-      },
-      {
-        id: 'integrations',
-        label: 'Integrations',
-        href: ROUTES.PROTECTED.INTEGRATIONS,
-        icon: <Zap className="h-5 w-5" />,
-      },
-    ],
-  },
-  {
     id: 'account',
     label: 'System & Account',
     items: [
-      {
-        id: 'notifications',
-        label: 'Notifications',
-        href: ROUTES.PROTECTED.NOTIFICATIONS,
-        icon: <Bell className="h-5 w-5" />,
-      },
       {
         id: 'settings',
         label: 'Settings',
@@ -168,11 +116,11 @@ export function getNavItemsForRole(role?: UserRole): NavItemConfig[] {
       return OWNER_NAV_ITEMS;
     case 'DEVELOPER':
       return OWNER_NAV_ITEMS.filter((item) =>
-        ['dashboard', 'projects', 'integrations', 'notifications', 'settings'].includes(item.id)
+        ['dashboard', 'projects', 'settings'].includes(item.id)
       );
     case 'CLIENT':
       return OWNER_NAV_ITEMS.filter((item) =>
-        ['dashboard', 'projects', 'reports', 'notifications'].includes(item.id)
+        ['dashboard', 'projects'].includes(item.id)
       );
     default:
       return OWNER_NAV_ITEMS;
