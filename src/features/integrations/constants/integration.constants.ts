@@ -1,0 +1,61 @@
+import { IntegrationProviderConfig } from '@/features/integrations/types';
+
+export const SYSTEM_INTEGRATION_PROVIDERS: IntegrationProviderConfig[] = [
+  {
+    id: 1,
+    name: 'GitHub',
+    slug: 'github',
+    category: 'VCS',
+    description: 'Version Control & Code Activity Monitor. Sync commits, pull requests, and repository activity.',
+    iconName: 'Github',
+    isSupportedInMvp: true,
+    isActive: true,
+    authType: 'OAUTH',
+  },
+  {
+    id: 2,
+    name: 'ClickUp',
+    slug: 'clickup',
+    category: 'PROJECT_MANAGEMENT',
+    description: 'Task & Work Management Workspace. Track task statuses, sprints, and delivery progress.',
+    iconName: 'CheckSquare',
+    isSupportedInMvp: true,
+    isActive: true,
+    authType: 'OAUTH',
+  },
+  {
+    id: 3,
+    name: 'Jira',
+    slug: 'jira',
+    category: 'PROJECT_MANAGEMENT',
+    description: 'Agile Issue & Sprint Tracking. Sync Jira issues, epic progress, and release cycles.',
+    iconName: 'Kanban',
+    isSupportedInMvp: false,
+    isActive: false,
+    authType: 'OAUTH',
+  },
+  {
+    id: 4,
+    name: 'GitLab',
+    slug: 'gitlab',
+    category: 'VCS',
+    description: 'Git Repository & CI/CD Pipelines. Monitor merge requests and build pipelines.',
+    iconName: 'GitBranch',
+    isSupportedInMvp: false,
+    isActive: false,
+    authType: 'OAUTH',
+  },
+  {
+    id: 5,
+    name: 'Azure DevOps',
+    slug: 'azure-devops',
+    category: 'VCS',
+    description: 'Microsoft Azure Repos & Pipelines. Sync Azure boards and repository commits.',
+    iconName: 'Cloud',
+    isSupportedInMvp: false,
+    isActive: false,
+    authType: 'OAUTH',
+  },
+];
+
+export const DEFAULT_PAGE_SIZE = 10;
