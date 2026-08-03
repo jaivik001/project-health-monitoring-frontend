@@ -1,0 +1,32 @@
+export const ROUTES = {
+  PUBLIC: {
+    HOME: '/',
+    LOGIN: '/login',
+    REGISTER: '/register',
+    FORGOT_PASSWORD: '/forgot-password',
+    RESET_PASSWORD: '/reset-password',
+    SESSION_EXPIRED: '/session-expired',
+  },
+  PROTECTED: {
+    DASHBOARD: '/dashboard',
+    ORGANIZATION: '/organization',
+    ORGANIZATION_SETUP: '/organization/setup',
+    PROJECTS: '/projects',
+    PROJECT_CREATE: '/projects/create',
+    PROJECT_EDIT: (id: string | number = ':id') => `/projects/${id}/edit`,
+    PROJECT_DETAILS: (id: string | number = ':id') => `/projects/${id}`,
+    HEALTH: '/health',
+    METRICS: '/metrics',
+    RISKS: '/risks',
+    FEEDBACK: '/feedback',
+    INTEGRATIONS: '/integrations',
+    REPORTS: '/reports',
+    NOTIFICATIONS: '/notifications',
+    SETTINGS: '/settings',
+    PROFILE: '/profile',
+  },
+  SYSTEM: {
+    UNAUTHORIZED: '/403',
+    NOT_FOUND: '/404',
+  },
+} as const;

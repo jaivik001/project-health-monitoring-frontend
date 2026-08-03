@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Semantic Surfaces & Backgrounds */
+    --bg-app: #f9fafb;        /* gray-50 */
+    --bg-card: #ffffff;       /* white */
+    --bg-popover: #ffffff;
+    --bg-muted: #f3f4f6;      /* gray-100 */
+    --bg-accent: #f0f7ff;     /* brand-50 */
+
+    /* Typography & Foreground */
+    --text-main: #111827;     /* gray-900 */
+    --text-muted: #6b7280;    /* gray-500 */
+    --text-inverse: #ffffff;
+
+    /* Borders & Dividers */
+    --border-subtle: #f3f4f6; /* gray-100 */
+    --border-default: #e5e7eb;/* gray-200 */
+    --border-strong: #d1d5db; /* gray-300 */
+
+    /* Health Indicator Tokens - Light Mode */
+    --health-good-bg: #ecfdf5;
+    --health-good-text: #047857;
+    --health-good-border: #a7f3d0;
+
+    --health-warning-bg: #fffbeb;
+    --health-warning-text: #b45309;
+    --health-warning-border: #fde68a;
+
+    --health-danger-bg: #fef2f2;
+    --health-danger-text: #b91c1c;
+    --health-danger-border: #fecaca;
+
+    --health-neutral-bg: #f3f4f6;
+    --health-neutral-text: #374151;
+    --health-neutral-border: #e5e7eb;
+  }
+
+  .dark {
+    /* Semantic Surfaces & Backgrounds */
+    --bg-app: #030712;        /* gray-950 */
+    --bg-card: #111827;       /* gray-900 */
+    --bg-popover: #1f2937;    /* gray-800 */
+    --bg-muted: #1f2937;      /* gray-800 */
+    --bg-accent: #082849;     /* brand-950 */
+
+    /* Typography & Foreground */
+    --text-main: #f9fafb;     /* gray-50 */
+    --text-muted: #9ca3af;    /* gray-400 */
+    --text-inverse: #111827;
+
+    /* Borders & Dividers */
+    --border-subtle: #1f2937; /* gray-800 */
+    --border-default: #374151;/* gray-700 */
+    --border-strong: #4b5563; /* gray-600 */
+
+    /* Health Indicator Tokens - Dark Mode */
+    --health-good-bg: rgba(6, 78, 59, 0.4);
+    --health-good-text: #6ee7b7;
+    --health-good-border: #065f46;
+
+    --health-warning-bg: rgba(120, 53, 15, 0.4);
+    --health-warning-text: #fcd34d;
+    --health-warning-border: #92400e;
+
+    --health-danger-bg: rgba(127, 29, 29, 0.4);
+    --health-danger-text: #fca5a5;
+    --health-danger-border: #991b1b;
+
+    --health-neutral-bg: rgba(55, 65, 81, 0.4);
+    --health-neutral-text: #d1d5db;
+    --health-neutral-border: #4b5563;
+  }
+
+  * {
+    border-color: var(--border-default);
+  }
+
+  body {
+    background-color: var(--bg-app);
+    color: var(--text-main);
+    font-feature-settings: "rlig" 1, "calt" 1;
+    @apply antialiased transition-colors duration-200;
+  }
+}
+
+/* Centralized Component Pattern Classes */
+@layer components {
+  /* Cards */
+  .phm-card {
+    @apply rounded-xl border border-gray-200 bg-white p-6 shadow-sm transition-all dark:border-gray-800 dark:bg-gray-900;
+  }
+
+  .phm-card-interactive {
+    @apply phm-card hover:border-brand-300 hover:shadow-md dark:hover:border-brand-700 active:scale-[0.99] cursor-pointer;
+  }
+
+  .phm-glass {
+    @apply backdrop-blur-md bg-white/70 dark:bg-gray-900/70 border border-white/20 dark:border-gray-800/40;
+  }
+
+  /* Typography Presets */
+  .phm-heading-1 {
+    @apply text-3xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100 sm:text-4xl;
+  }
+
+  .phm-heading-2 {
+    @apply text-2xl font-bold tracking-tight text-gray-900 dark:text-gray-100 sm:text-3xl;
+  }
+
+  .phm-heading-3 {
+    @apply text-lg font-semibold tracking-tight text-gray-900 dark:text-gray-100;
+  }
+
+  .phm-subtitle {
+    @apply text-sm text-gray-500 dark:text-gray-400;
+  }
+
+  .phm-label {
+    @apply text-xs font-semibold uppercase tracking-wider text-gray-700 dark:text-gray-300;
+  }
+
+  /* Health Badges */
+  .phm-badge-good {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold border border-[var(--health-good-border)] bg-[var(--health-good-bg)] text-[var(--health-good-text)];
+  }
+
+  .phm-badge-warning {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold border border-[var(--health-warning-border)] bg-[var(--health-warning-bg)] text-[var(--health-warning-text)];
+  }
+
+  .phm-badge-danger {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold border border-[var(--health-danger-border)] bg-[var(--health-danger-bg)] text-[var(--health-danger-text)];
+  }
+
+  .phm-badge-neutral {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold border border-[var(--health-neutral-border)] bg-[var(--health-neutral-bg)] text-[var(--health-neutral-text)];
+  }
+
+  /* Form Elements */
+  .phm-input {
+    @apply block w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 text-sm text-gray-900 placeholder-gray-400 transition-colors focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500 disabled:cursor-not-allowed disabled:bg-gray-100 disabled:opacity-60 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100 dark:placeholder-gray-500 dark:focus:border-brand-400 dark:focus:ring-brand-400;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-600;
+}
